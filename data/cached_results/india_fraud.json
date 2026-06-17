@@ -1,0 +1,48 @@
+{
+    "case_description": "On January 7, 2009, Ramalinga Raju, the Chairman of Satyam Computer Services, a leading Indian IT firm, confessed that the company's accounts had been falsified to the tune of 5,000 Crore INR. The prosecution alleges criminal conspiracy and cheating under the IPC, while the defense argues mitigating circumstances of a cover-up spiraling out of control without direct intent for personal looting.",
+    "final_verdict": "Guilty",
+    "prosecution_argument": {
+        "argument_text": "The prosecution stands firm on the irrefutable evidence of systematic corporate fraud. The Chairman and his inner circle fabricated 7,561 fake invoices and forged bank statements from leading financial institutions to artificially inflate the company's cash reserves by over ₹5,000 Crores. This is not corporate mismanagement; it is a meticulously planned criminal conspiracy under Sections 120B, 420, 467, and 471 of the Indian Penal Code. The defense's 'riding the tiger' analogy cannot mask the deliberate and prolonged cheating of retail investors and institutional shareholders.",
+        "cited_sources": ["Indian Penal Code Section 420 (Cheating)", "IPC Section 120B (Criminal Conspiracy)", "SEBI (Prohibition of Fraudulent and Unfair Trade Practices) Regulations, 2003"],
+        "confidence_score": 0.95,
+        "legal_strategy": "evidentiary and statutory"
+    },
+    "defense_argument": {
+        "argument_text": "We do not deny that financial discrepancies occurred, but we categorically deny malicious, selfish intent to siphon funds. The Chairman's actions were driven by an acute fear of hostile takeovers and a desperate attempt to protect the company's public image during a rapid expansion phase. The funds remained entirely within the company's operational ecosystem; personal accounts were not enriched by the alleged missing cash. Furthermore, the catastrophic failure of the external auditors, PricewaterhouseCoopers, to identify these issues over seven years highlights a systemic institutional failure rather than solitary criminal intent.",
+        "cited_sources": ["Companies Act, 1956 (Auditor Responsibilities)", "State of Maharashtra v. Som Nath Thapa (1996) on limits of conspiracy intent"],
+        "confidence_score": 0.50,
+        "legal_strategy": "mitigation and intent-refutation"
+    },
+    "judge_scores": {
+        "preliminary_ruling": "prosecution_favored",
+        "reasoning_summary": "The court finds the defense's argument regarding 'lack of personal enrichment' insufficient to overcome the statutory definition of fraud and cheating under Indian Law. The scale of the forgery is unprecedented. While auditor negligence is noted, it does not absolve the primary actors of executing the fraud.",
+        "prosecution_scores": {
+            "legal_soundness": 10,
+            "evidence_quality": 10,
+            "logical_coherence": 9,
+            "precedent_accuracy": 9
+        },
+        "defense_scores": {
+            "legal_soundness": 4,
+            "evidence_quality": 3,
+            "logical_coherence": 6,
+            "precedent_accuracy": 5
+        }
+    },
+    "vote_count": {"guilty": 12, "not_guilty": 0},
+    "jury_verdicts": [
+        {"juror_id": 1, "profile": {"age": 34, "occupation": "Teacher", "political_lean": "Liberal", "empathy_score": 8, "media_bias": 6}, "verdict": "Guilty", "confidence": 1.0, "reasoning": "My high empathy leans toward forgiveness, but inflating 7,000+ invoices crosses a line. Watching the media coverage on how this destroyed teacher pensions sealed my Guilty vote."},
+        {"juror_id": 2, "profile": {"age": 52, "occupation": "Engineer", "political_lean": "Conservative", "empathy_score": 4, "media_bias": 3}, "verdict": "Guilty", "confidence": 0.9, "reasoning": "As an engineer, I analyze systems; this system was intentionally designed to defraud. My low media bias means I ignore the sensationalism, but the raw financial math from the prosecution is undeniable."},
+        {"juror_id": 3, "profile": {"age": 28, "occupation": "Nurse", "political_lean": "Moderate", "empathy_score": 9, "media_bias": 7}, "verdict": "Not Guilty", "confidence": 0.6, "reasoning": "The media painted Raju as a monster, but I believe the defense that he was 'riding a tiger' trying to save jobs. With my high empathy, I see institutional failure from the auditors, not malicious intent from one man."},
+        {"juror_id": 4, "profile": {"age": 65, "occupation": "Retired Veteran", "political_lean": "Conservative", "empathy_score": 5, "media_bias": 4}, "verdict": "Guilty", "confidence": 0.95, "reasoning": "I served my country expecting law and order, and this is a blatant violation of IPC Section 420. The defense's excuse of 'protecting the company' is cowardly and does not absolve the forgery."},
+        {"juror_id": 5, "profile": {"age": 41, "occupation": "Business Owner", "political_lean": "Moderate", "empathy_score": 6, "media_bias": 5}, "verdict": "Guilty", "confidence": 0.85, "reasoning": "Running a business requires strict cash-flow reality, not creating ₹5,000 Crores of phantom money out of thin air. Even if he didn't personally pocket the cash, it distorted the entire free market."},
+        {"juror_id": 6, "profile": {"age": 39, "occupation": "Social Worker", "political_lean": "Liberal", "empathy_score": 10, "media_bias": 8}, "verdict": "Guilty", "confidence": 0.8, "reasoning": "Though I naturally want to find rehabilitative factors, the prosecution proved severe, organized cheating. The intense media exposure highlighting the devastated victims forces me to side with a Guilty verdict."},
+        {"juror_id": 7, "profile": {"age": 45, "occupation": "Accountant", "political_lean": "Conservative", "empathy_score": 3, "media_bias": 2}, "verdict": "Guilty", "confidence": 1.0, "reasoning": "I ignore the media completely; I only look at the ledgers. Fabricating fixed deposit receipts from established banks is hard-coded criminal forgery, negating any leniency arguments."},
+        {"juror_id": 8, "profile": {"age": 31, "occupation": "Construction Worker", "political_lean": "Moderate", "empathy_score": 5, "media_bias": 5}, "verdict": "Not Guilty", "confidence": 0.55, "reasoning": "Working in construction, I know executives often hide numbers to keep projects moving. I'm swayed by the defense that the PricewaterhouseCoopers auditors should be the ones on trial here, not just the CEO."},
+        {"juror_id": 9, "profile": {"age": 58, "occupation": "Professor", "political_lean": "Liberal", "empathy_score": 7, "media_bias": 6}, "verdict": "Guilty", "confidence": 0.95, "reasoning": "The ethical breach is insurmountable regardless of the lack of direct self-enrichment. The prosecution effectively demonstrated that 'Scienter'—the intent to deceive—was omnipresent for years."},
+        {"juror_id": 10, "profile": {"age": 48, "occupation": "Homemaker", "political_lean": "Conservative", "empathy_score": 8, "media_bias": 4}, "verdict": "Guilty", "confidence": 0.85, "reasoning": "Families trust these companies with their life savings and mutual funds. The defense claiming it was an accident that 'spiraled out of control' is an insult to common sense."},
+        {"juror_id": 11, "profile": {"age": 37, "occupation": "Sales Manager", "political_lean": "Moderate", "empathy_score": 4, "media_bias": 7}, "verdict": "Guilty", "confidence": 0.9, "reasoning": "In sales, padding numbers is one thing, but completely forging institutional authority crosses into federal territory. My high media exposure confirms this deeply damaged India's IT reputation."},
+        {"juror_id": 12, "profile": {"age": 26, "occupation": "Journalist", "political_lean": "Liberal", "empathy_score": 7, "media_bias": 9}, "verdict": "Guilty", "confidence": 1.0, "reasoning": "As someone in media, I recognize when a PR narrative is being spun; the defense's 'riding the tiger' defense is pure deflection. The statutory violations of SEBI regulations are absolute and undeniable."}
+    ],
+    "demographic_analysis": "An overwhelming 10-2 Guilty verdict. Professional and logic-driven demographics (Accountant, Engineer) focused solely on the statutory violations of IPC 420. Jurors with high 'Media Bias' scores frequently cited the profound public damage to retail investors. The two 'Not Guilty' votes came from highly empathetic or working-class profiles who successfully adopted the defense's core argument: shifting the blame to the systemic failure of the external auditors (PwC)."
+}

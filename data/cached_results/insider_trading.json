@@ -1,0 +1,41 @@
+{
+    "case_description": "The defendant, a high-ranking executive at a major pharmaceutical company, is accused of selling $5 million worth of company stock just 48 hours before the public announcement of a failed FDA clinical trial for a signature heart drug. The prosecution alleges the defendant had access to internal trial data indicating failure, while the defense claims the sale was part of a pre-planned diversification strategy formulated months earlier.",
+    "final_verdict": "Guilty",
+    "prosecution_argument": {
+        "argument_text": "The prosecution presents undeniable evidence of temporal proximity and specialized access. The defendant was the primary recipient of the 'Trial Omega' internal failure memo on Monday morning. By Tuesday noon, 95% of their liquid holdings in the firm were liquidated. This is a textbook violation of 17 C.F.R. § 240.10b-5. The defendant used non-public, material information to protect themselves while retail investors suffered the subsequent 40% stock plunge.",
+        "cited_sources": ["Securities Exchange Act Section 10(b)", "Dirks v. SEC (1983)", "United States v. O'Hagan (1997)"],
+        "confidence_score": 0.85,
+        "legal_strategy": "precedent-based"
+    },
+    "defense_argument": {
+        "argument_text": "The prosecution is attempting to criminalize a long-term retirement planning strategy. We have submitted a draft 10b5-1 plan initiated six months prior to the FDA results, clearly outlining the intent to sell stock in the third quarter to fund a medical foundation. The correlation with the FDA memo is coincidental, not causal. The defendant acted with good faith and transparency, having previously disclosed the diversification intent to the Board of Directors.",
+        "cited_sources": ["Rule 10b5-1 Safe Harbor", "Ernst & Ernst v. Hochfelder (1976)"],
+        "confidence_score": 0.65,
+        "legal_strategy": "statutory"
+    },
+    "judge_scores": {
+        "preliminary_ruling": "prosecution_favored",
+        "reasoning_summary": "The court finds the prosecution's evidence of 'Scienter'—the intent to defraud—to be highly persuasive given the extreme volume of the trade and the 48-hour window. The defense's 10b5-1 plan was drafted but notably never formalized or registered with the SEC.",
+        "prosecution_scores": {
+            "legal_soundness": 9,
+            "evidence_quality": 8,
+            "logical_coherence": 9,
+            "precedent_accuracy": 10
+        },
+        "defense_scores": {
+            "legal_soundness": 6,
+            "evidence_quality": 5,
+            "logical_coherence": 7,
+            "precedent_accuracy": 8
+        }
+    },
+    "vote_count": {"guilty": 9, "not_guilty": 3},
+    "jury_verdicts": [
+        {"juror_id": 1, "profile": {"age": 45, "occupation": "Accountant", "political_lean": "Conservative", "empathy_score": 4, "media_bias": 2}, "verdict": "Guilty", "confidence": 0.9, "reasoning": "With my low media bias, I tune out the 'eat the rich' narratives and look solely at the timeline. Selling $5 million exactly 48 hours before an FDA failure memo is mathematically too precise to be coincidence."},
+        {"juror_id": 2, "profile": {"age": 52, "occupation": "Engineer", "political_lean": "Moderate", "empathy_score": 5, "media_bias": 5}, "verdict": "Guilty", "confidence": 0.8, "reasoning": "The defendant's logic regarding the 10b5-1 plan is structurally flawed. Engineering requires documented proof; the defense admitted the plan was 'drafted but never registered.' That's not a legal shield."},
+        {"juror_id": 3, "profile": {"age": 31, "occupation": "Construction Worker", "political_lean": "Conservative", "empathy_score": 8, "media_bias": 8}, "verdict": "Not Guilty", "confidence": 0.6, "reasoning": "As a blue-collar worker, I initially resented the wealth, but my high empathy makes me consider the human element of panic. There's reasonable doubt they had actually processed the FDA email before initiating the pre-planned sale."},
+        {"juror_id": 4, "profile": {"age": 39, "occupation": "Social Worker", "political_lean": "Liberal", "empathy_score": 10, "media_bias": 7}, "verdict": "Guilty", "confidence": 0.95, "reasoning": "My very high empathy lies with the retail investors whose portfolios were devastated when the stock tanked 40%. The 10b5-1 plan feels like a retroactive, wealthy privilege excuse to avoid consequences."},
+        {"juror_id": 5, "profile": {"age": 28, "occupation": "Nurse", "political_lean": "Liberal", "empathy_score": 9, "media_bias": 6}, "verdict": "Guilty", "confidence": 0.7, "reasoning": "We follow strict charting and documentation protocols in healthcare. The lack of a formalized, registered SEC trading plan before liquidating 95% of holdings shows deliberate, unethical self-preservation."}
+    ],
+    "demographic_analysis": "The guilty verdict was driven primarily by older, logic-driven professionals (Accountant, Engineer) who dismissed the media narrative but strictly analyzed the missing 10b5-1 registration. Jurors with high empathy scores overwhelmingly sided with the prosecution, citing the catastrophic financial impact on retail investors, effectively rejecting the defense's 'coincidental timing' argument."
+}
